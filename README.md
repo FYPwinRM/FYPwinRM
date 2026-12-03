@@ -1,5 +1,3 @@
-# Hi, I'm ikuto107 👋
-
 Cybersecurity Higher Diploma grad and PolyU Information Security student.
 Tech-savvy, collaborative problem-solver ready to excel in a professional
 cybersecurity role.
