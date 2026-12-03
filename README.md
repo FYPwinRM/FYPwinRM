@@ -4,11 +4,18 @@ Cybersecurity Higher Diploma grad and PolyU Information Security student.
 Tech-savvy, collaborative problem-solver ready to excel in a professional
 cybersecurity role.
 
-## Projects
+## Personal Projects
 
 - [pdf-searchable-tool](https://github.com/FYPwinRM/pdf-searchable-tool) -
   turn scanned PDFs into searchable PDFs with a modern web UI
-  (NiceGUI + RapidOCR)
+  (NiceGUI + RapidOCR). A personal project for exploring and developing
+  useful tools.
+
+## School Projects
+
+- 2023年9月 – 2025年5月
+  Final Year Project: Automated Active Directory Setup and Recovery Tool
+  (WinRMSetup)
 
 ## Skills
 
