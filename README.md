@@ -18,6 +18,4 @@ cybersecurity role.
 ## Skills
 
 - Cybersecurity & information security
-- Python and web development
-- OCR and document automation tooling
 - Collaborative problem solving
